@@ -2,7 +2,7 @@
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Swift | [INI → JSON](task_1_swift/README.md) |
-| 2 | D | [PPM P3 → PGM P2](task_2_d/README.md) |
-| 3 | F# | [TSV → CSV](task_3_fsharp/README.md) |
+| 1 | Swift | [Преобразование прямоугольников SVG в таблицу TSV](task_1_swift/README.md) |
+| 2 | D | [Преобразование матрицы смежности CSV в список рёбер TSV](task_2_d/README.md) |
+| 3 | F# | [Преобразование трека GPX в SVG-карту](task_3_fsharp/README.md) |
 | 4 | Scala | [Структурированный лог → JSON Lines](task_4_scala/README.md) |

@@ -2,7 +2,7 @@
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Erlang | [TCP-калькулятор](task_1_erlang/README.md) |
-| 2 | Elixir | [Сервер показаний датчиков](task_2_elixir/README.md) |
-| 3 | Nim | [TCP-сервис проверки палиндромов](task_3_nim/README.md) |
-| 4 | Clojure | [TCP-сервис списка задач](task_4_clojure/README.md) |
+| 1 | Erlang | [Сервер расчёта следующей даты повторяющегося события](task_1_erlang/README.md) |
+| 2 | Elixir | [Сервер отслеживания активности клиентов по периодическим сигналам](task_2_elixir/README.md) |
+| 3 | Nim | [Сервер поиска слов по маске в словаре](task_3_nim/README.md) |
+| 4 | Clojure | [Сервер поиска свободного места для прямоугольного блока на сетке](task_4_clojure/README.md) |

@@ -2,13 +2,13 @@
 
 **Студент:** Дмитриенко Яна  
 **Группа:** 5030102/30401  
-**Курс:** «Новые языки программирования»  
+**Курс:** «Новые языки программирования»
 
 ## Требования
 
 - 5 тем, по 4 самостоятельные программы на тему;
 - всего 20 программ на **20 разных языках**;
-- не менее двух алгоритмических задач с рекурсией (предложены четыре);
+- не менее двух алгоритмических задач с рекурсией (в данном плане все четыре алгоритмические задачи используют рекурсию);
 - без специализированных библиотек, выполняющих основную логику задания: используются стандартные библиотеки и средства языка.
 
 ## Выбор языков и заданий
@@ -17,43 +17,43 @@
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Rust | [Параллельное вычисление статистики массива](1_threads/task_1_rust/README.md) |
-| 2 | Kotlin | [Многопоточная обработка очереди заказов](1_threads/task_2_kotlin/README.md) |
-| 3 | Julia | [Параллельное численное интегрирование](1_threads/task_3_julia/README.md) |
+| 1 | Rust | [Параллельная пикселизация изображения по блокам](1_threads/task_1_rust/README.md) |
+| 2 | Kotlin | [Параллельная проверка контрольных цифр штрихкодов](1_threads/task_2_kotlin/README.md) |
+| 3 | Julia | [Параллельный поиск корней уравнений методом бисекции](1_threads/task_3_julia/README.md) |
 | 4 | Ruby | [Параллельная проверка текстовых файлов](1_threads/task_4_ruby/README.md) |
 
 ### 2. Алгоритмическая задача
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Haskell | [Рекурсивная сортировка слиянием](2_algorithms/task_1_haskell/README.md) |
-| 2 | Prolog | [Задача о N ферзях](2_algorithms/task_2_prolog/README.md) |
-| 3 | OCaml | [Рекурсивный поиск пути в лабиринте](2_algorithms/task_3_ocaml/README.md) |
-| 4 | Scheme | [Рекурсивная обработка вложенных списков](2_algorithms/task_4_scheme/README.md) |
+| 1 | Haskell | [Рекурсивное построение кривой Коха](2_algorithms/task_1_haskell/README.md) |
+| 2 | Prolog | [Подбор слов для кроссворда по пересечениям](2_algorithms/task_2_prolog/README.md) |
+| 3 | OCaml | [Построение арифметического выражения из заданных чисел](2_algorithms/task_3_ocaml/README.md) |
+| 4 | Scheme | [Определение выигрышных позиций в игре с камнями](2_algorithms/task_4_scheme/README.md) |
 
 ### 3. Ввод/вывод в консоль и файл
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Lua | [Консольный менеджер заметок](3_io/task_1_lua/README.md) |
+| 1 | Lua | [Журнал обслуживания велосипеда с отчётом по пробегу](3_io/task_1_lua/README.md) |
 | 2 | Perl | [Обработка учебного CSV с оценками](3_io/task_2_perl/README.md) |
-| 3 | Groovy | [Анализатор текстовых журналов](3_io/task_3_groovy/README.md) |
-| 4 | Standard ML | [Частотный словарь слов из файла](3_io/task_4_ml/README.md) |
+| 3 | Groovy | [Перенос текста на строки заданной ширины с сохранением абзацев](3_io/task_3_groovy/README.md) |
+| 4 | Standard ML | [Сбор комментариев из файлов исходного кода в один отчёт](3_io/task_4_ml/README.md) |
 
 ### 4. Клиент-серверное взаимодействие
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Erlang | [TCP-калькулятор](4_client_server/task_1_erlang/README.md) |
-| 2 | Elixir | [Сервер показаний датчиков](4_client_server/task_2_elixir/README.md) |
-| 3 | Nim | [TCP-сервис проверки палиндромов](4_client_server/task_3_nim/README.md) |
-| 4 | Clojure | [TCP-сервис списка задач](4_client_server/task_4_clojure/README.md) |
+| 1 | Erlang | [Сервер расчёта следующей даты повторяющегося события](4_client_server/task_1_erlang/README.md) |
+| 2 | Elixir | [Сервер отслеживания активности клиентов по периодическим сигналам](4_client_server/task_2_elixir/README.md) |
+| 3 | Nim | [Сервер поиска слов по маске в словаре](4_client_server/task_3_nim/README.md) |
+| 4 | Clojure | [Сервер поиска свободного места для прямоугольного блока на сетке](4_client_server/task_4_clojure/README.md) |
 
 ### 5. Конвертация данных из одного формата в другой
 
 | № | Язык | Задание |
 |---|---|---|
-| 1 | Swift | [INI → JSON](5_convert/task_1_swift/README.md) |
-| 2 | D | [PPM P3 → PGM P2](5_convert/task_2_d/README.md) |
-| 3 | F# | [TSV → CSV](5_convert/task_3_fsharp/README.md) |
+| 1 | Swift | [Преобразование прямоугольников SVG в таблицу TSV](5_convert/task_1_swift/README.md) |
+| 2 | D | [Преобразование матрицы смежности CSV в список рёбер TSV](5_convert/task_2_d/README.md) |
+| 3 | F# | [Преобразование трека GPX в SVG-карту](5_convert/task_3_fsharp/README.md) |
 | 4 | Scala | [Структурированный лог → JSON Lines](5_convert/task_4_scala/README.md) |
