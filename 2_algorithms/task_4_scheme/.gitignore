@@ -1,0 +1,4 @@
+output/
+*.go
+*.log
+.DS_Store
