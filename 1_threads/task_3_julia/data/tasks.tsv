@@ -1,0 +1,13 @@
+# id	function	left	right	epsilon
+T01	cubic	1	2	1e-8
+T02	cosminusx	0	1	1e-8
+T03	squareminus2	1	2	1e-8
+T04	sinminus05	0	1	1e-8
+T05	cubic	2	3	1e-8
+T06	squareminus2	-2	0	1e-8
+T07	linear	1	3	1e-8
+T08	linear	-1	1	1e-8
+T09	cosminusx	-1	0	1e-8
+T10	cubic	2	1	1e-8
+T11	cubic	1	2	0
+T12	unknown	0	1	1e-8
