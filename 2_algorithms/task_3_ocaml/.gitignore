@@ -1,0 +1,6 @@
+build/
+*.cmi
+*.cmo
+*.cmx
+*.o
+.DS_Store
