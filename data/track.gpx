@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="student" xmlns="http://www.topografix.com/GPX/1/1">
+<trk><name>Sample</name><trkseg>
+<trkpt lat="48.000" lon="9.000"/>
+<trkpt lat="48.006" lon="9.008"/>
+<trkpt lat="48.004" lon="9.020"/>
+<trkpt lat="48.013" lon="9.025"/>
+</trkseg></trk>
+</gpx>
