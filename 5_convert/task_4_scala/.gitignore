@@ -1,0 +1,4 @@
+build/
+.scala-build/
+.bsp/
+output/
