@@ -1,0 +1,13 @@
+bag
+bar
+bat
+can
+cap
+car
+care
+cart
+cat
+core
+dig
+dog
+dug
